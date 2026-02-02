@@ -1,0 +1,17 @@
+{
+  "tasks": [
+    { "id": "T1", "title": "Project setup (package.json, tsconfig, deps)", "role": "agent", "status": "pending", "phase": "execute" },
+    { "id": "T2", "title": "Types and config module", "role": "human", "status": "pending", "phase": "execute" },
+    { "id": "T3", "title": "Database layer (db.ts)", "role": "agent", "status": "pending", "phase": "execute" },
+    { "id": "T4", "title": "LLM client (llm.ts)", "role": "human", "status": "pending", "phase": "execute" },
+    { "id": "T5", "title": "Write command", "role": "agent", "status": "pending", "phase": "execute" },
+    { "id": "T6", "title": "Analyze command", "role": "human", "status": "pending", "phase": "execute" },
+    { "id": "T7", "title": "History command", "role": "agent", "status": "pending", "phase": "execute" },
+    { "id": "T8", "title": "Summarize command", "role": "human", "status": "pending", "phase": "execute" },
+    { "id": "T9", "title": "CLI entry point", "role": "agent", "status": "pending", "phase": "execute" },
+    { "id": "T10", "title": "Tests (vitest)", "role": "agent", "status": "pending", "phase": "execute" },
+    { "id": "T11", "title": "README.md", "role": "agent", "status": "pending", "phase": "execute" },
+    { "id": "T12", "title": "Review & fix", "role": "both", "status": "pending", "phase": "review" },
+    { "id": "T13", "title": "Final integration & publish", "role": "agent", "status": "pending", "phase": "integrate" }
+  ]
+}
